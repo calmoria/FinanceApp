@@ -1,0 +1,1116 @@
+{
+  "sourceLanguage": "uk",
+  "strings": {
+    "category.%@": {},
+    "category.cafe": {
+      "comment": "Категорія: кафе та ресторани",
+      "extractionState": "stale",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cafes & Restaurants"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Кафе та ресторани"
+          }
+        }
+      }
+    },
+    "category.entertainment": {
+      "comment": "Категорія: розваги",
+      "extractionState": "stale",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Entertainment"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Розваги"
+          }
+        }
+      }
+    },
+    "category.groceries": {
+      "comment": "Категорія: продукти харчування",
+      "extractionState": "stale",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Groceries"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Продукти"
+          }
+        }
+      }
+    },
+    "category.health": {
+      "comment": "Категорія: здоров'я та аптека",
+      "extractionState": "stale",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Health"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Здоров'я"
+          }
+        }
+      }
+    },
+    "category.income": {
+      "comment": "Категорія: дохід",
+      "extractionState": "stale",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Income"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Дохід"
+          }
+        }
+      }
+    },
+    "category.other": {
+      "comment": "Категорія: інше",
+      "extractionState": "stale",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Other"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Інше"
+          }
+        }
+      }
+    },
+    "category.shopping": {
+      "comment": "Категорія: шопінг",
+      "extractionState": "stale",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Shopping"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Шопінг"
+          }
+        }
+      }
+    },
+    "category.transfers": {
+      "comment": "Категорія: перекази",
+      "extractionState": "stale",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Transfers"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Перекази"
+          }
+        }
+      }
+    },
+    "category.transport": {
+      "comment": "Категорія: транспорт",
+      "extractionState": "stale",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Transport"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Транспорт"
+          }
+        }
+      }
+    },
+    "category.utilities": {
+      "comment": "Категорія: комунальні послуги",
+      "extractionState": "stale",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Utilities"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Комунальні послуги"
+          }
+        }
+      }
+    },
+    "common.cancel": {
+      "comment": "Кнопка скасування",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cancel"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Скасувати"
+          }
+        }
+      }
+    },
+    "common.dismiss": {
+      "comment": "Кнопка закрити",
+      "extractionState": "stale",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dismiss"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Закрити"
+          }
+        }
+      }
+    },
+    "common.ok": {
+      "comment": "Кнопка ОК",
+      "extractionState": "stale",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "OK"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "OK"
+          }
+        }
+      }
+    },
+    "dashboard.expenses_by_category": {
+      "comment": "Заголовок секції витрат по категоріях",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Expenses by Category"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Витрати по категоріях"
+          }
+        }
+      }
+    },
+    "dashboard.income_label": {
+      "comment": "Підпис суми доходів на дашборді",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Income"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Дохід"
+          }
+        }
+      }
+    },
+    "dashboard.no_expenses": {
+      "comment": "Порожній стан доната витрат",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No expenses for the selected period."
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Немає витрат за вибраний період."
+          }
+        }
+      }
+    },
+    "dashboard.period_30_days": {
+      "comment": "Назва вибраного періоду — 30 днів",
+      "extractionState": "stale",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Last 30 Days"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "30 днів"
+          }
+        }
+      }
+    },
+    "dashboard.period_current_month": {
+      "comment": "Назва вибраного періоду — поточний місяць",
+      "extractionState": "stale",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This Month"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Поточний місяць"
+          }
+        }
+      }
+    },
+    "dashboard.period_week": {
+      "comment": "Назва вибраного періоду — тиждень",
+      "extractionState": "stale",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This Week"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Тиждень"
+          }
+        }
+      }
+    },
+    "dashboard.placeholder": {
+      "comment": "Текст-заглушка на екрані дашборду",
+      "extractionState": "stale",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Your financial overview will appear here."
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Тут з'явиться ваш фінансовий огляд."
+          }
+        }
+      }
+    },
+    "dashboard.spent_label": {
+      "comment": "Підпис суми витрат на дашборді",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Spent"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Витрачено"
+          }
+        }
+      }
+    },
+    "dashboard.title": {
+      "comment": "Заголовок екрану дашборду",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dashboard"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Дашборд"
+          }
+        }
+      }
+    },
+    "dashboard.uah_only_note": {
+      "comment": "Примітка що враховуються тільки UAH транзакції",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Only UAH transactions are shown."
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Відображаються тільки транзакції у гривні."
+          }
+        }
+      }
+    },
+    "error.decoding": {
+      "comment": "Помилка: помилка розбору даних",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Data parsing error. Please try again later."
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Помилка обробки даних. Спробуйте пізніше."
+          }
+        }
+      }
+    },
+    "error.http_generic": {
+      "comment": "Помилка: загальна HTTP помилка",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Server error (%@). Please try again later."
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Помилка сервера (%@). Спробуйте пізніше."
+          }
+        }
+      }
+    },
+    "error.invalid_token": {
+      "comment": "Помилка: недійсний або відсутній токен",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Invalid or missing token. Please reconnect your account."
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Недійсний або відсутній токен. Будь ласка, підключіть акаунт знову."
+          }
+        }
+      }
+    },
+    "error.network": {
+      "comment": "Помилка: мережева помилка",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Network error. Please check your internet connection."
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Помилка мережі. Перевірте підключення до інтернету."
+          }
+        }
+      }
+    },
+    "error.period_too_long": {
+      "comment": "Помилка: занадто довгий період",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The selected period is too long. Maximum is 31 days."
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Вибраний період занадто довгий. Максимум — 31 день."
+          }
+        }
+      }
+    },
+    "error.rate_limited": {
+      "comment": "Помилка: занадто багато запитів",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Too many requests. Please try again in a minute."
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Забагато запитів. Спробуйте через хвилину."
+          }
+        }
+      }
+    },
+    "error.unknown": {
+      "comment": "Помилка: невідома помилка",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "An unknown error occurred. Please try again."
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Сталася невідома помилка. Спробуйте ще раз."
+          }
+        }
+      }
+    },
+    "settings.placeholder": {
+      "comment": "Текст-заглушка на екрані налаштувань",
+      "extractionState": "stale",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "App settings will appear here."
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Тут з'являться налаштування застосунку."
+          }
+        }
+      }
+    },
+    "settings.title": {
+      "comment": "Заголовок екрану налаштувань",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Settings"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Налаштування"
+          }
+        }
+      }
+    },
+    "tab.dashboard": {
+      "comment": "Назва вкладки «Дашборд»",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dashboard"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Дашборд"
+          }
+        }
+      }
+    },
+    "tab.settings": {
+      "comment": "Назва вкладки «Налаштування»",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Settings"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Налаштування"
+          }
+        }
+      }
+    },
+    "tab.transactions": {
+      "comment": "Назва вкладки «Транзакції»",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Transactions"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Транзакції"
+          }
+        }
+      }
+    },
+    "token.connect_button": {
+      "comment": "Кнопка підключення токена",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Connect"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Підключити"
+          }
+        }
+      }
+    },
+    "token.connected_description": {
+      "comment": "Опис стану підключення",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Your Monobank account is connected. Transactions sync automatically."
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ваш акаунт Monobank підключено. Транзакції синхронізуються автоматично."
+          }
+        }
+      }
+    },
+    "token.connected_title": {
+      "comment": "Заголовок: токен підключено",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Connected"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Підключено"
+          }
+        }
+      }
+    },
+    "token.connecting": {
+      "comment": "Стан підключення (завантаження)",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Connecting…"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Підключення…"
+          }
+        }
+      }
+    },
+    "token.disconnect_button": {
+      "comment": "Кнопка видалення токена та даних",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Delete Data"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Видалити дані"
+          }
+        }
+      }
+    },
+    "token.disconnect_confirm_action": {
+      "comment": "Кнопка підтвердження видалення",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Delete"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Видалити"
+          }
+        }
+      }
+    },
+    "token.disconnect_confirm_message": {
+      "comment": "Повідомлення підтвердження видалення",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This will remove your token and all locally saved transactions and accounts. This action cannot be undone."
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Це видалить ваш токен та всі локально збережені транзакції й рахунки. Цю дію неможливо скасувати."
+          }
+        }
+      }
+    },
+    "token.disconnect_confirm_title": {
+      "comment": "Заголовок підтвердження видалення",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Delete All Data?"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Видалити всі дані?"
+          }
+        }
+      }
+    },
+    "token.field_label": {
+      "comment": "Підпис поля токена",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Personal token"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Персональний токен"
+          }
+        }
+      }
+    },
+    "token.field_placeholder": {
+      "comment": "Плейсхолдер поля введення токена",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Paste your token here"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Вставте ваш токен тут"
+          }
+        }
+      }
+    },
+    "token.hint": {
+      "comment": "Підказка як отримати токен",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Get your token at token.monobank.ua"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Отримайте токен на token.monobank.ua"
+          }
+        }
+      }
+    },
+    "token.success": {
+      "comment": "Повідомлення про успішне підключення",
+      "extractionState": "stale",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Successfully connected!"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Успішно підключено!"
+          }
+        }
+      }
+    },
+    "token.title": {
+      "comment": "Заголовок секції підключення токена",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Monobank Connection"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Підключення Monobank"
+          }
+        }
+      }
+    },
+    "transaction.amount_label": {
+      "comment": "Підпис суми транзакції",
+      "extractionState": "stale",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Amount"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Сума"
+          }
+        }
+      }
+    },
+    "transaction.balance_label": {
+      "comment": "Підпис балансу після транзакції",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Balance after"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Баланс після"
+          }
+        }
+      }
+    },
+    "transaction.category_label": {
+      "comment": "Підпис вибору категорії",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Category"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Категорія"
+          }
+        }
+      }
+    },
+    "transaction.category_overridden": {
+      "comment": "Позначка що категорія змінена вручну",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Manually set"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Встановлено вручну"
+          }
+        }
+      }
+    },
+    "transaction.date_label": {
+      "comment": "Підпис дати транзакції",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Date"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Дата"
+          }
+        }
+      }
+    },
+    "transaction.detail_title": {
+      "comment": "Заголовок деталей транзакції",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Transaction"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Транзакція"
+          }
+        }
+      }
+    },
+    "transaction.mcc_label": {
+      "comment": "Підпис коду MCC",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "MCC"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "MCC"
+          }
+        }
+      }
+    },
+    "transactions.empty_hint": {
+      "comment": "Підказка порожнього стану транзакцій",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Connect your Monobank account in Settings to start tracking expenses."
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Підключіть акаунт Monobank у Налаштуваннях, щоб почати відстежувати витрати."
+          }
+        }
+      }
+    },
+    "transactions.empty_title": {
+      "comment": "Заголовок порожнього стану транзакцій",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No Transactions"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Немає операцій"
+          }
+        }
+      }
+    },
+    "transactions.hold_warning": {
+      "comment": "Попередження про hold-транзакції (один рахунок)",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld pending transactions may change or be cancelled."
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld транзакцій у стані очікування — вони можуть змінитись або скасуватись."
+          }
+        }
+      }
+    },
+    "transactions.placeholder": {
+      "comment": "Текст-заглушка на екрані транзакцій",
+      "extractionState": "stale",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Your transactions will appear here."
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Тут з'являться ваші транзакції."
+          }
+        }
+      }
+    },
+    "transactions.refresh_button": {
+      "comment": "Кнопка оновлення транзакцій у тулбарі",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Refresh"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Оновити"
+          }
+        }
+      }
+    },
+    "transactions.retry_button": {
+      "comment": "Кнопка повторної спроби",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Try Again"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Спробувати знову"
+          }
+        }
+      }
+    },
+    "transactions.title": {
+      "comment": "Заголовок екрану транзакцій",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Transactions"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Транзакції"
+          }
+        }
+      }
+    },
+    "Сума": {},
+    "token.delete_data_failed": {
+      "comment": "Попередження: локальні дані не вдалося повністю очистити",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Could not fully clear local data. The token has been removed."
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Не вдалося повністю очистити локальні дані. Токен видалено."
+          }
+        }
+      }
+    },
+    "token.delete_data_retry": {
+      "comment": "Кнопка повторної спроби очищення даних",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Try again"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Спробувати ще раз"
+          }
+        }
+      }
+    }
+  },
+  "version": "1.0"
+}
